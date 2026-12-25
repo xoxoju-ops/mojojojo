@@ -1227,3 +1227,135 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .trust-line__main { font-size: 13px; }
   .end-cta__btn { max-width: 420px; margin-left: auto; margin-right: auto; }
 }
+
+/* ---------- nokkari: ガチャ設置場所・入荷確認店舗 ---------- */
+.shop-areas {
+  display: grid;
+  gap: 10px;
+}
+.shop-area {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 11px 12px 12px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.shop-area__title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  font-weight: 900;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.shop-area__title::before {
+  content: "";
+  width: 5px;
+  height: 16px;
+  border-radius: 3px;
+  background: var(--accent);
+  flex: none;
+}
+.shop-area__n {
+  margin-left: auto;
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--pink-soft);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.shop-group { margin: 0; }
+.shop-group + .shop-group { margin-top: 9px; }
+.shop-group__name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 5px;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1.4;
+  color: var(--accent-deep);
+}
+.shop-n {
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 3px 5px;
+  border-radius: 999px;
+  background: rgba(220, 130, 165, 0.16);
+  color: var(--accent-deep);
+}
+.shop-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+}
+.shop-tags li {
+  max-width: 100%;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--pink-soft);
+  border: 1px solid var(--line);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+.shop-pref { margin: 0; }
+.shop-pref + .shop-pref {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px dashed var(--line-strong);
+}
+.shop-pref__name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 6px;
+  font-size: 12.5px;
+  font-weight: 900;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.shop-tip {
+  margin-top: 12px;
+  padding: 11px 13px 12px;
+  background: linear-gradient(180deg, #fffaf0 0%, #fff3dd 100%);
+  border: 1.5px solid #efd9a4;
+  border-radius: 16px;
+}
+.shop-tip__title {
+  display: inline-block;
+  margin: 0;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: #6a4c00;
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1.6;
+}
+.shop-tip__text {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+.shop-tip__text a { font-weight: 900; }
+@media (min-width: 600px) {
+  .shop-areas { gap: 12px; }
+  .shop-area { padding: 13px 15px 14px; }
+  .shop-tags li { font-size: 11.5px; }
+}
