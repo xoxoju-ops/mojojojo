@@ -136,13 +136,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .hero__title {
   margin: 0;
   font-weight: 900;
-  font-size: clamp(25px, 7.4vw, 42px);
-  line-height: 1.22;
-  letter-spacing: 0.01em;
+  font-size: clamp(30px, 9vw, 46px);
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   color: var(--ink);
 }
-.hero__title .sp { display: none; }
-.hero__title-sub { display: inline; }
 .hero__sub {
   margin: 9px auto 0;
   max-width: 34em;
@@ -569,10 +567,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 
 /* ---------- responsive ---------- */
-@media (max-width: 480px) {
-  .hero__title-sub { display: block; font-size: 0.8em; margin-top: 2px; }
-}
-
 @media (min-width: 600px) {
   .page { padding: 0 20px 56px; }
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
