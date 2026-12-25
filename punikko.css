@@ -985,3 +985,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (min-width: 600px) {
   .grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; margin-left: auto; margin-right: auto; }
 }
+
+/* ---------- punikko status trim (2026-12-25) ---------- */
+.status-memo {
+  margin: 0 0 8px;
+  padding: 8px 12px;
+  background: var(--pink-soft);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 12px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+.status-memo strong { color: var(--ink); font-weight: 900; }
+.status-grid.status-grid--single { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 600px) {
+  .status-grid.status-grid--single { grid-template-columns: minmax(0, 1fr); }
+  .status-memo { font-size: 12px; }
+}
