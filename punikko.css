@@ -1023,6 +1023,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 
 /* ---------- rakuten-top CRO (2026-12-25) ---------- */
+.verdict__main--s { font-size: clamp(11px, 2.8vw, 13.5px); }
 .section__t-small {
   display: block;
   font-size: 11.5px;
@@ -1151,6 +1152,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   color: var(--accent-deep);
 }
 
+.card__btn.card__btn--s { font-size: 12px; letter-spacing: 0; }
 .end-cta {
   margin-top: 26px;
   padding: 16px 14px 14px;
