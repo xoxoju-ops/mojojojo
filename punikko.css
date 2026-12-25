@@ -1359,3 +1359,60 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .shop-area { padding: 13px 15px 14px; }
   .shop-tags li { font-size: 11.5px; }
 }
+
+/* ---------- kami: 神商品・新商品まとめ (2026-12-25) ---------- */
+.goods-filter { margin: 0 6px 9px; }
+.guide-steps {
+  list-style: none;
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+}
+.guide-step {
+  display: flex;
+  gap: 10px;
+  padding: 11px 12px 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.guide-step__num {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 900;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.guide-step__body { min-width: 0; flex: 1; }
+.guide-step__title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 900;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.guide-step__text {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 599px) {
+  .page-kami .hero__visual { max-width: 148px; margin-top: 6px; }
+}
+@media (min-width: 600px) {
+  .goods-filter { margin-left: 0; margin-right: 0; }
+  .guide-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .guide-step { flex-direction: column; gap: 8px; padding: 14px 14px 15px; }
+}

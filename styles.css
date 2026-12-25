@@ -593,7 +593,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 /* ---------- subnav strip (2026-12-25) ---------- */
 .subnav {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 6px;
   margin: 10px 0 0;
 }
@@ -613,6 +613,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--punikko { background: #fff0f5; border-color: #f6c9d8; }
 .subnav-card--charm { background: #eef8ff; border-color: #bfdcf3; }
 .subnav-card--nokkari { background: #fff7dc; border-color: #eed48a; }
+.subnav-card--kami { background: #eefaf3; border-color: #a9dfc0; }
 .subnav-card__icon { flex: none; display: inline-flex; width: 30px; height: 30px; }
 .subnav-card__icon svg { display: block; width: 30px; height: 30px; }
 .subnav-card__body { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1; }
@@ -634,7 +635,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card__arrow { flex: none; font-weight: 900; font-size: 13px; line-height: 1; color: var(--accent); }
 .subnav-card--charm .subnav-card__arrow { color: #3f8fcc; }
 .subnav-card--nokkari .subnav-card__arrow { color: #b07a00; }
+.subnav-card--kami .subnav-card__arrow { color: #2e8b63; }
 @media (max-width: 599px) {
+  .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
   .subnav-card__icon { width: 22px; height: 22px; }
   .subnav-card__icon svg { width: 22px; height: 22px; }
