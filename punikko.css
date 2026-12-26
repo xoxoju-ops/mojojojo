@@ -1421,3 +1421,54 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (max-width: 599px) {
   .page-mejirushi .hero__visual { max-width: 148px; margin-top: 6px; }
 }
+
+/* ---------- pouch: シリコンポーチ1・2まとめ (2026-12-26) ---------- */
+.card__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.card__series {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 900;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.card__series--1 { background: #fff3c4; color: #7a5300; border: 1px solid #f0d078; }
+.card__series--2 { background: #e6f0ff; color: #1e5a9c; border: 1px solid #b3cdf5; }
+.card[data-batch="2"] { border-color: #c9d9f2; }
+.card[data-batch="2"] .card__media { background: #f2f7ff; }
+.compare-figs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.compare-fig {
+  margin: 0;
+  padding: 6px 6px 7px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.compare-fig img { width: 100%; height: auto; border-radius: 10px; display: block; }
+.compare-fig figcaption {
+  margin-top: 5px;
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 900;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.pod-specs { display: grid; gap: 10px; }
+.page-pouch .goods-filter { margin: 0 6px 7px; }
+@media (max-width: 599px) {
+  .page-pouch .hero__visual { max-width: 100px; margin-top: 4px; }
+}
+@media (min-width: 600px) {
+  .page-pouch .hero__visual { max-width: 196px; }
+  .pod-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .page-pouch .goods-filter { margin-left: 0; margin-right: 0; }
+}
