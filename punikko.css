@@ -1416,3 +1416,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .guide-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .guide-step { flex-direction: column; gap: 8px; padding: 14px 14px 15px; }
 }
+
+/* ---------- mejirushi: めじるしアクセサリーまとめ (2026-12-26) ---------- */
+@media (max-width: 599px) {
+  .page-mejirushi .hero__visual { max-width: 148px; margin-top: 6px; }
+}
