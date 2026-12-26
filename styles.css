@@ -645,8 +645,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--book .subnav-card__arrow { color: #b5761a; }
 .subnav-card--badge { background: #e8f7f3; border-color: #9ad6c8; }
 .subnav-card--badge .subnav-card__arrow { color: #1c8a7a; }
+.subnav-card--odekake { background: #f3fbe8; border-color: #b6dc91; }
+.subnav-card--odekake .subnav-card__arrow { color: #4f8a2f; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .subnav-card--odekake { grid-column: 1 / -1; }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
   .subnav-card__icon { width: 22px; height: 22px; }
   .subnav-card__icon svg { width: 22px; height: 22px; }
@@ -655,7 +658,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .subnav-card__sub { font-size: 9px; }
 }
 @media (min-width: 600px) {
-  .subnav { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .subnav { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
   .subnav-card { padding: 9px 12px; gap: 8px; }
 }
 @media (min-width: 600px) and (max-width: 959px) {
@@ -666,4 +669,4 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .subnav-card__title { font-size: 10.4px; }
   .subnav-card__sub { font-size: 9px; }
 }
-/* 8 cards: mobile 2 cols x 4 rows (max-width 599) / 600px+ 4 cols x 2 rows */
+/* 9 cards: mobile 2 cols x 4 rows + 9th full width (max-width 599) / 600px+ 3 cols x 3 rows */
