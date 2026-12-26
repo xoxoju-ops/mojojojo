@@ -1515,3 +1515,21 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* ---------- badge: ぬいぐるみフェイスバッジまとめ (2026-12-26) ---------- */
+.page-badge .card__series { background: #e9f8ee; color: #1c6b49; border: 1px solid #a9dfc0; }
+.page-badge .card__pick { background: linear-gradient(180deg, #eafaf0 0%, #d7f3e2 100%); border-color: #9ed8b7; }
+.page-badge .card__pick-lead { color: #1c6b49; }
+.page-badge .card__media { background: #fffaf0; }
+.page-badge .hero__visual { background: #fffaf0; }
+.page-badge .section__note { margin-top: 8px; }
+.page-badge .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-badge .hero__visual { max-width: 140px; margin-top: 6px; }
+  .page-badge .hero__title { font-size: clamp(19px, 5.6vw, 26px); }
+  .page-badge .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-badge .hero__visual { max-width: 240px; }
+  .page-badge .pod-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+}
