@@ -950,6 +950,29 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .lineup-card--secret { background: #fbf7ff; }
 .lineup-card--secret .lineup-card__name { color: var(--accent-deep); }
+.lineup-card__btn {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 46px;
+  padding: 8px 4px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #c9427a 0%, #b8336a 100%);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  box-shadow: 0 3px 0 rgba(110, 30, 65, 0.35);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.lineup-card__btn:hover { filter: brightness(1.06); }
+.lineup-card__btn:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(110, 30, 65, 0.35); }
 
 .search-cta__sub {
   margin: 6px 2px 0;
@@ -1655,6 +1678,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .page-macaroni .hero__visual { background: #fffaf0; }
 .page-macaroni .section__note { margin-top: 8px; }
 .page-macaroni .hero__brsp { display: inline; }
+.page-macaroni .lineup-card__memo { margin-bottom: 6px; }
 @media (max-width: 599px) {
   .page-macaroni .hero__visual { max-width: 150px; margin-top: 6px; }
   .page-macaroni .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
@@ -1662,4 +1686,38 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 @media (min-width: 600px) {
   .page-macaroni .hero__visual { max-width: 240px; }
+}
+
+/* ---------- beverly: ビバリー mojojojo シール＆スタンプ まとめ (2026-12-28) ---------- */
+.page-beverly .card__series { background: #e8f8fb; color: #0f6273; border: 1px solid #a8dce6; }
+.page-beverly .card__pick { background: linear-gradient(180deg, #f1fcfe 0%, #d9f3f8 100%); border-color: #a8dce6; }
+.page-beverly .card__pick-lead { color: #0f6273; }
+.page-beverly .card__media { background: #fffaf0; }
+.page-beverly .hero__visual { background: #fffaf0; }
+.page-beverly .section__note { margin-top: 8px; }
+.page-beverly .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-beverly .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-beverly .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-beverly .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-beverly .hero__visual { max-width: 240px; }
+}
+
+/* ---------- kiyohara: 清原×mojojojo コラボ生地 まとめ (2026-12-28) ---------- */
+.page-kiyohara .card__series { background: #fdeaf1; color: #8f2d53; border: 1px solid #f0bfd3; }
+.page-kiyohara .card__pick { background: linear-gradient(180deg, #fff2f7 0%, #fbdce8 100%); border-color: #f0bfd3; }
+.page-kiyohara .card__pick-lead { color: #8f2d53; }
+.page-kiyohara .card__media { background: #fffaf0; }
+.page-kiyohara .hero__visual { background: #fffaf0; }
+.page-kiyohara .section__note { margin-top: 8px; }
+.page-kiyohara .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-kiyohara .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-kiyohara .hero__title { font-size: clamp(17px, 5vw, 26px); }
+  .page-kiyohara .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-kiyohara .hero__visual { max-width: 240px; }
 }
