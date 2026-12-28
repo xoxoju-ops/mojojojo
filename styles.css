@@ -647,9 +647,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--badge .subnav-card__arrow { color: #1c8a7a; }
 .subnav-card--odekake { background: #f3fbe8; border-color: #b6dc91; }
 .subnav-card--odekake .subnav-card__arrow { color: #4f8a2f; }
+.subnav-card--macaroni { background: #fff2e3; border-color: #f0c293; }
+.subnav-card--macaroni .subnav-card__arrow { color: #b9621f; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .subnav-card--odekake { grid-column: 1 / -1; }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
   .subnav-card__icon { width: 22px; height: 22px; }
   .subnav-card__icon svg { width: 22px; height: 22px; }
@@ -660,6 +661,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (min-width: 600px) {
   .subnav { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
   .subnav-card { padding: 9px 12px; gap: 8px; }
+  .subnav-card--macaroni { grid-column: 1 / -1; }
 }
 @media (min-width: 600px) and (max-width: 959px) {
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
@@ -669,4 +671,4 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .subnav-card__title { font-size: 10.4px; }
   .subnav-card__sub { font-size: 9px; }
 }
-/* 9 cards: mobile 2 cols x 4 rows + 9th full width (max-width 599) / 600px+ 3 cols x 3 rows */
+/* 10 cards: mobile 2 cols x 5 rows (max-width 599) / 600px+ 3 cols x 3 rows + 10th full width */

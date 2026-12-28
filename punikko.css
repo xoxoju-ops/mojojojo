@@ -1646,3 +1646,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .store-card__name { font-size: 14.5px; }
   .store-card__list li, .store-card__meta { font-size: 12px; }
 }
+
+/* ---------- macaroni: mojojojo×macaroni edge まとめ (2026-12-28) ---------- */
+.page-macaroni .card__series { background: #fff1e3; color: #8a4a12; border: 1px solid #f0c79a; }
+.page-macaroni .card__pick { background: linear-gradient(180deg, #fff6ea 0%, #ffe8cf 100%); border-color: #f0c79a; }
+.page-macaroni .card__pick-lead { color: #8a4a12; }
+.page-macaroni .card__media { background: #fffaf0; }
+.page-macaroni .hero__visual { background: #fffaf0; }
+.page-macaroni .section__note { margin-top: 8px; }
+.page-macaroni .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-macaroni .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-macaroni .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-macaroni .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-macaroni .hero__visual { max-width: 240px; }
+}
