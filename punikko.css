@@ -1721,3 +1721,37 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (min-width: 600px) {
   .page-kiyohara .hero__visual { max-width: 240px; }
 }
+
+/* ---------- basket: mojojojo キャラバスケット まとめ (2026-12-29) ---------- */
+.page-basket .card__series { background: #eaf4ff; color: #24578f; border: 1px solid #b6d3f5; }
+.page-basket .card__pick { background: linear-gradient(180deg, #f5faff 0%, #e2f0ff 100%); border-color: #b6d3f5; }
+.page-basket .card__pick-lead { color: #24578f; }
+.page-basket .card__media { background: #fffaf0; }
+.page-basket .hero__visual { background: #fffaf0; }
+.page-basket .section__note { margin-top: 8px; }
+.page-basket .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-basket .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-basket .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-basket .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-basket .hero__visual { max-width: 240px; }
+}
+
+/* ---------- mug: mojojojo スープマグ まとめ (2026-12-29) ---------- */
+.page-mug .card__series { background: #fdf3e2; color: #8a5512; border: 1px solid #ebc995; }
+.page-mug .card__pick { background: linear-gradient(180deg, #fff9ef 0%, #fdeacd 100%); border-color: #ebc995; }
+.page-mug .card__pick-lead { color: #8a5512; }
+.page-mug .card__media { background: #fffaf0; }
+.page-mug .hero__visual { background: #fffaf0; }
+.page-mug .section__note { margin-top: 8px; }
+.page-mug .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-mug .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-mug .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-mug .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-mug .hero__visual { max-width: 240px; }
+}

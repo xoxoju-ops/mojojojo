@@ -653,6 +653,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--beverly .subnav-card__arrow { color: #12879b; }
 .subnav-card--kiyohara { background: #fdf0f5; border-color: #f0bfd3; }
 .subnav-card--kiyohara .subnav-card__arrow { color: #bd4a78; }
+.subnav-card--basket { background: #eaf4ff; border-color: #b6d3f5; }
+.subnav-card--basket .subnav-card__arrow { color: #3a78bd; }
+.subnav-card--mug { background: #fdf3e2; border-color: #ebc995; }
+.subnav-card--mug .subnav-card__arrow { color: #b06e22; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
