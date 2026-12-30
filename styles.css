@@ -667,6 +667,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--towel .subnav-card__arrow { color: #c0702a; }
 .subnav-card--tissuecover { background: #eef0ff; border-color: #bcc3ee; }
 .subnav-card--tissuecover .subnav-card__arrow { color: #3b45a8; }
+.subnav-card--globalwork { background: #eaf0ff; border-color: #b9c9f0; }
+.subnav-card--globalwork .subnav-card__arrow { color: #2f56b3; }
+.subnav-card--ichibankuji { background: #e9f7ef; border-color: #a8dcc0; }
+.subnav-card--ichibankuji .subnav-card__arrow { color: #21845a; }
+.subnav-card--wappen { background: #fdeaf1; border-color: #f0bfd3; }
+.subnav-card--wappen .subnav-card__arrow { color: #b0406e; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }

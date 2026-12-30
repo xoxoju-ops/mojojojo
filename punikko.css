@@ -2034,3 +2034,56 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .instock-card__price { font-size: 13px; }
   .instock-card__desc { font-size: 11.5px; }
 }
+
+/* ---------- globalwork / ichibankuji / wappen: 新3ページ (2026-12-30) ---------- */
+.page-globalwork .card__series { background: #eaf0ff; color: #2a4a94; border: 1px solid #b9c9f0; }
+.page-globalwork .card__pick { background: linear-gradient(180deg, #f3f7ff 0%, #e1ebff 100%); border-color: #b9c9f0; }
+.page-globalwork .card__pick-lead { color: #2a4a94; }
+.page-globalwork .card__media { background: #fffaf0; }
+.page-globalwork .hero__visual { background: #fffaf0; }
+.page-globalwork .lineup-card__media { background: #fffaf0; }
+.page-globalwork .section__note { margin-top: 8px; }
+.page-globalwork .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-globalwork .hero__visual { max-width: 190px; margin-top: 6px; }
+  .page-globalwork .hero__title { font-size: clamp(17px, 5vw, 26px); }
+  .page-globalwork .hero__brsp { display: block; }
+  .page-globalwork .lineup-card__body { padding-left: 8px; padding-right: 8px; }
+  .page-globalwork .lineup-card__name { font-size: 12px; }
+  .page-globalwork .lineup-card__motif, .page-globalwork .lineup-card__memo { font-size: 10px; }
+}
+@media (min-width: 600px) {
+  .page-globalwork .hero__visual { max-width: 280px; }
+}
+.page-ichibankuji .card__series { background: #e9f7ef; color: #1c6b49; border: 1px solid #a9dfc0; }
+.page-ichibankuji .card__pick { background: linear-gradient(180deg, #effbf6 0%, #d9f4e7 100%); border-color: #a7ddc6; }
+.page-ichibankuji .card__pick-lead { color: #1c6b49; }
+.page-ichibankuji .card__media { background: #fffaf0; }
+.page-ichibankuji .hero__visual { background: #fffaf0; }
+.page-ichibankuji .lineup-card__media { background: #fffaf0; }
+.page-ichibankuji .section__note { margin-top: 8px; }
+.page-ichibankuji .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-ichibankuji .hero__visual { max-width: 220px; margin-top: 6px; }
+  .page-ichibankuji .hero__title { font-size: clamp(17px, 5vw, 26px); }
+  .page-ichibankuji .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-ichibankuji .hero__visual { max-width: 340px; }
+}
+.page-wappen .card__series { background: #fdeaf1; color: #8f2d53; border: 1px solid #f0bfd3; }
+.page-wappen .card__pick { background: linear-gradient(180deg, #fff2f7 0%, #fbdce8 100%); border-color: #f0bfd3; }
+.page-wappen .card__pick-lead { color: #8f2d53; }
+.page-wappen .card__media { background: #fffaf0; }
+.page-wappen .hero__visual { background: #fffaf0; }
+.page-wappen .lineup-card__media { background: #fffaf0; }
+.page-wappen .section__note { margin-top: 8px; }
+.page-wappen .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-wappen .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-wappen .hero__title { font-size: clamp(17px, 5vw, 26px); }
+  .page-wappen .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-wappen .hero__visual { max-width: 240px; }
+}
