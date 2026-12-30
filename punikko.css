@@ -1888,3 +1888,40 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .page-bathball .retailer thead th, .page-bathball .retailer td { font-size: 11.5px; }
   .page-cleaning .retailer thead th, .page-cleaning .retailer td { font-size: 11.5px; }
 }
+
+/* ---------- towel / tissuecover: 新2ページ (2026-12-30) ---------- */
+.page-towel .card__series { background: #fff4e8; color: #8a4d12; border: 1px solid #f0c9a2; }
+.page-towel .card__pick { background: linear-gradient(180deg, #fff8ef 0%, #fdebd6 100%); border-color: #f0c9a2; }
+.page-towel .card__pick-lead { color: #8a4d12; }
+.page-towel .card__media { background: #fffaf0; }
+.page-towel .hero__visual { background: #fffaf0; }
+.page-towel .section__note { margin-top: 8px; }
+.page-towel .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-towel .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-towel .hero__title { font-size: clamp(18px, 5.1vw, 26px); }
+  .page-towel .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-towel .hero__visual { max-width: 240px; }
+}
+.page-tissuecover .card__series { background: #eef0ff; color: #333a8f; border: 1px solid #bcc3ee; }
+.page-tissuecover .card__pick { background: linear-gradient(180deg, #f4f5ff 0%, #e3e6ff 100%); border-color: #bcc3ee; }
+.page-tissuecover .card__pick-lead { color: #333a8f; }
+.page-tissuecover .card__media { background: #fffaf0; }
+.page-tissuecover .hero__visual { background: #fffaf0; }
+.page-tissuecover .section__note { margin-top: 8px; }
+.page-tissuecover .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-tissuecover .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-tissuecover .hero__title { font-size: clamp(17px, 4.9vw, 26px); }
+  .page-tissuecover .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-tissuecover .hero__visual { max-width: 240px; }
+}
+@media (min-width: 600px) {
+  .page-towel .retailer-row__name, .page-tissuecover .retailer-row__name { width: 22%; }
+  .page-towel .retailer thead th, .page-towel .retailer td { font-size: 11.5px; }
+  .page-tissuecover .retailer thead th, .page-tissuecover .retailer td { font-size: 11.5px; }
+}

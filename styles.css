@@ -663,6 +663,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--wetsheet .subnav-card__arrow { color: #3f64b8; }
 .subnav-card--cleaning { background: #f4f1ff; border-color: #cfc4f0; }
 .subnav-card--cleaning .subnav-card__arrow { color: #6a55bd; }
+.subnav-card--towel { background: #fff4e8; border-color: #f0c9a2; }
+.subnav-card--towel .subnav-card__arrow { color: #c0702a; }
+.subnav-card--tissuecover { background: #eef0ff; border-color: #bcc3ee; }
+.subnav-card--tissuecover .subnav-card__arrow { color: #3b45a8; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
@@ -684,7 +688,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .subnav-card__title { font-size: 10.4px; }
   .subnav-card__sub { font-size: 9px; }
 }
-/* 17 cards: mobile 2 cols / 600px+ 3 cols */
+/* 19 cards: mobile 2 cols / 600px+ 3 cols */
 
 /* ---------- color & animal quick guide (2026-12-29) ---------- */
 .colors__lead {
