@@ -1487,8 +1487,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .pod-specs { display: grid; gap: 10px; }
 .page-pouch .goods-filter { margin: 0 6px 7px; }
+/* 2026-12-30: 第1弾・第2弾の2カード並び（2列）でメタ・タグを折り返す */
+.page-pouch .card__series, .page-pouch .card__tags li { white-space: normal; }
+.page-pouch .card__tags li { overflow-wrap: anywhere; }
 @media (max-width: 599px) {
   .page-pouch .hero__visual { max-width: 100px; margin-top: 4px; }
+  .page-pouch .card__body { padding: 7px 7px 9px; }
+  .page-pouch .card__sub { font-size: 10px; }
+  .page-pouch .card__btn.card__btn--s { font-size: 11.5px; padding: 10px 4px; }
 }
 @media (min-width: 600px) {
   .page-pouch .hero__visual { max-width: 196px; }
