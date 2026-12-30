@@ -1833,3 +1833,58 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .related-card__name { font-size: 14px; }
   .related-card__desc { font-size: 11.5px; }
 }
+
+/* ---------- bathball / wetsheet / cleaning: 新3ページ (2026-12-30) ---------- */
+.page-bathball .card__series { background: #e8f8f1; color: #1c6b49; border: 1px solid #a9dfc0; }
+.page-bathball .card__pick { background: linear-gradient(180deg, #effbf6 0%, #d9f4e7 100%); border-color: #a7ddc6; }
+.page-bathball .card__pick-lead { color: #1c6b49; }
+.page-bathball .card__media { background: #fffaf0; }
+.page-bathball .hero__visual { background: #fffaf0; }
+.page-bathball .section__note { margin-top: 8px; }
+.page-bathball .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-bathball .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-bathball .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-bathball .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-bathball .hero__visual { max-width: 240px; }
+}
+.page-wetsheet .card__series { background: #eef4ff; color: #2c4f95; border: 1px solid #b8cdf3; }
+.page-wetsheet .card__pick { background: linear-gradient(180deg, #f3f7ff 0%, #e1ebff 100%); border-color: #b8cdf3; }
+.page-wetsheet .card__pick-lead { color: #2c4f95; }
+.page-wetsheet .card__media { background: #fffaf0; }
+.page-wetsheet .hero__visual { background: #fffaf0; }
+.page-wetsheet .section__note { margin-top: 8px; }
+.page-wetsheet .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-wetsheet .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-wetsheet .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-wetsheet .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-wetsheet .hero__visual { max-width: 240px; }
+}
+.page-cleaning .card__series { background: #f4f1ff; color: #4f3a9a; border: 1px solid #cfc4f0; }
+.page-cleaning .card__pick { background: linear-gradient(180deg, #f8f6ff 0%, #ece6ff 100%); border-color: #cfc4f0; }
+.page-cleaning .card__pick-lead { color: #4f3a9a; }
+.page-cleaning .card__media { background: #fffaf0; }
+.page-cleaning .hero__visual { background: #fffaf0; }
+.page-cleaning .section__note { margin-top: 8px; }
+.page-cleaning .hero__brsp { display: inline; }
+@media (max-width: 599px) {
+  .page-cleaning .hero__visual { max-width: 150px; margin-top: 6px; }
+  .page-cleaning .hero__title { font-size: clamp(18px, 5.3vw, 26px); }
+  .page-cleaning .hero__brsp { display: block; }
+}
+@media (min-width: 600px) {
+  .page-cleaning .hero__visual { max-width: 240px; }
+}
+/* 4-column comparison tables: keep 4th cell readable on mobile */
+.retailer td.retailer-row__note + td.retailer-row__note { margin-top: 3px; }
+@media (min-width: 600px) {
+  .page-bathball .retailer-row__name, .page-wetsheet .retailer-row__name, .page-cleaning .retailer-row__name { width: 22%; }
+  .page-wetsheet .retailer thead th, .page-wetsheet .retailer td { font-size: 11.5px; }
+  .page-bathball .retailer thead th, .page-bathball .retailer td { font-size: 11.5px; }
+  .page-cleaning .retailer thead th, .page-cleaning .retailer td { font-size: 11.5px; }
+}

@@ -657,6 +657,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--basket .subnav-card__arrow { color: #3a78bd; }
 .subnav-card--mug { background: #fdf3e2; border-color: #ebc995; }
 .subnav-card--mug .subnav-card__arrow { color: #b06e22; }
+.subnav-card--bathball { background: #e8f8f1; border-color: #a7ddc6; }
+.subnav-card--bathball .subnav-card__arrow { color: #1e8a66; }
+.subnav-card--wetsheet { background: #eef4ff; border-color: #b8cdf3; }
+.subnav-card--wetsheet .subnav-card__arrow { color: #3f64b8; }
+.subnav-card--cleaning { background: #f4f1ff; border-color: #cfc4f0; }
+.subnav-card--cleaning .subnav-card__arrow { color: #6a55bd; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
@@ -678,7 +684,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .subnav-card__title { font-size: 10.4px; }
   .subnav-card__sub { font-size: 9px; }
 }
-/* 12 cards: mobile 2 cols x 6 rows (max-width 599) / 600px+ 3 cols x 4 rows */
+/* 17 cards: mobile 2 cols / 600px+ 3 cols */
 
 /* ---------- color & animal quick guide (2026-12-29) ---------- */
 .colors__lead {
