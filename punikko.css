@@ -2078,6 +2078,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .page-wappen .hero__visual { background: #fffaf0; }
 .page-wappen .lineup-card__media { background: #fffaf0; }
 .page-wappen .section__note { margin-top: 8px; }
+.page-wappen .lineup-card__memo { margin-bottom: 6px; }
+.page-wappen .lineup-card__btn { font-size: 11.5px; padding-left: 2px; padding-right: 2px; }
 .page-wappen .hero__brsp { display: inline; }
 @media (max-width: 599px) {
   .page-wappen .hero__visual { max-width: 150px; margin-top: 6px; }
