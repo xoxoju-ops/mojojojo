@@ -673,6 +673,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .subnav-card--ichibankuji .subnav-card__arrow { color: #21845a; }
 .subnav-card--wappen { background: #fdeaf1; border-color: #f0bfd3; }
 .subnav-card--wappen .subnav-card__arrow { color: #b0406e; }
+
+
+/* 2026-12-31: popup / cafe */
+.subnav-card--popup { background: #ffeceb; border-color: #f2bdb8; }
+.subnav-card--popup .subnav-card__arrow { color: #c0392b; }
+.subnav-card--cafe { background: #fff4dc; border-color: #eccf8f; }
+.subnav-card--cafe .subnav-card__arrow { color: #9a6b16; }
 @media (max-width: 599px) {
   .subnav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .subnav-card { padding: 6px 6px; gap: 4px; min-height: 52px; border-radius: 14px; }
