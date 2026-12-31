@@ -2098,3 +2098,42 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (min-width: 600px) {
   .page-wappen .hero__visual { max-width: 240px; }
 }
+
+/* ---------- amazon (2026-12-31): 楽天在庫なし時のAmazon導線 ---------- */
+.amz-block {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1.5px dashed var(--line);
+}
+.amz-block__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 2px 8px;
+  font-size: 12.5px;
+  font-weight: 900;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.amz-block__mark {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #232f3e;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+}
+.card--amz { border-color: #d9cdb4; background: #fffdf8; }
+.card__badge--amz { background: #ffe9c7; color: #7a4b00; }
+.card__btn--amz {
+  background: linear-gradient(180deg, #3a4759 0%, #232f3e 100%);
+  box-shadow: 0 3px 0 rgba(20, 28, 38, 0.35);
+}
+.card__btn--amz:hover { filter: brightness(1.1); }
+.card__btn--amz:active { box-shadow: 0 1px 0 rgba(20, 28, 38, 0.35); }
+.card__btn-note--amz { color: #6b5a3a; }
