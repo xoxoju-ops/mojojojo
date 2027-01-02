@@ -1196,3 +1196,14 @@ a.quicklook-row:active { transform: translateY(1px); }
   .buynow-item__name { font-size: 12px; }
   .buynow-item__price { font-size: 12px; }
 }
+
+
+/* 2027-01-02: lunchbag / ecobag / figure3 / mirror */
+.subnav-card--lunchbag { background: #fbf1e2; border-color: #e4cda6; }
+.subnav-card--lunchbag .subnav-card__arrow { color: #7a5a2e; }
+.subnav-card--ecobag { background: #e8f2ff; border-color: #bcd4f5; }
+.subnav-card--ecobag .subnav-card__arrow { color: #2c5fa8; }
+.subnav-card--figure3 { background: #e3f6ee; border-color: #a9dec7; }
+.subnav-card--figure3 .subnav-card__arrow { color: #1f7c54; }
+.subnav-card--mirror { background: #ffeef2; border-color: #f3c3d4; }
+.subnav-card--mirror .subnav-card__arrow { color: #b0406e; }
